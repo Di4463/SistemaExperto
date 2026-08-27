@@ -20,6 +20,6 @@ py -m venv venv
 
 python -m pip install -r requirements.txt
 
-### 5. Ejecutar el sistema
+## Ejecutar el sistema
 
 python gui_ml_expert_system.py
